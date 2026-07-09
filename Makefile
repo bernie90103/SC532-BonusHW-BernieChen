@@ -15,7 +15,7 @@ run: $(TARGET)
 	./$(TARGET)
 
 zip: clean
-	cd .. && zip -r bonusHW/$(ZIP) bonusHW -x "bonusHW/$(ZIP)"
+	cd .. && zip -r bonusHW/$(ZIP) bonusHW -x "bonusHW/$(ZIP)" "bonusHW/.git/*" "bonusHW/bonus_hw" "bonusHW/bonus_output.txt" "bonusHW/bonus_hw_learning_guide.html"
 
 clean:
 	rm -f $(TARGET) bonus_output.txt $(ZIP)
